@@ -1,0 +1,117 @@
+/*
+    ----------------------------------------------------------------------
+    STYLESHEET FOR THE WEBPAGE ASSIGNMENT
+    This file demonstrates the key requirements of the assignment:
+    - Basic styling properties (color, background, font-family).
+    - Proper use of the CSS Box Model (margin, padding, border).
+    - Clean and readable CSS code.
+    ----------------------------------------------------------------------
+*/
+
+/* Global Body and Element Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8; /* A very light blue-gray background */
+    color: #1e293b; /* A dark text color for contrast */
+    line-height: 1.6;
+}
+
+/* ----------------------------------------------------------------------
+   NAVIGATION BAR STYLING (Optional Enhancement)
+   This section shows layout with Flexbox and also uses padding and margin.
+   ---------------------------------------------------------------------- */
+.main-nav ul {
+    list-style: none; /* Removes the bullet points */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Aligns the list items horizontally */
+    justify-content: center; /* Centers the navigation links */
+    background-color: #0f172a; /* Dark background for the nav bar */
+}
+
+.main-nav li {
+    /* Padding is used here to give the link a large clickable area */
+    padding: 1rem 1.5rem;
+    border-right: 1px solid #334155; /* A subtle separator between links */
+}
+
+.main-nav a {
+    color: #f8fafc; /* Light text color for contrast */
+    text-decoration: none; /* Removes the underline from links */
+    font-weight: bold;
+    /* This transition makes the hover effect smooth */
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #3b82f6; /* Changes color on hover for feedback */
+}
+
+/* ----------------------------------------------------------------------
+   MAIN CONTAINER STYLING
+   This centers our main content area.
+   ---------------------------------------------------------------------- */
+.container {
+    max-width: 960px; /* Limits the content width for readability on large screens */
+    margin: 2rem auto; /* Centers the container horizontally and adds vertical space */
+    padding: 2rem;
+    background-color: #ffffff; /* White background for the content box */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styling */
+h1 {
+    text-align: center;
+    color: #0f172a;
+}
+
+/* ----------------------------------------------------------------------
+   CARD STYLING (Explicit Box Model Demonstration)
+   This is the core of the assignment. We use all Box Model properties.
+   ---------------------------------------------------------------------- */
+.card {
+    /* Margin: The space OUTSIDE the card, pushing it away from other elements */
+    margin: 2.5rem;
+    
+    /* Border: The line that wraps around the element */
+    border: 2px solid #3b82f6;
+    
+    /* Padding: The space INSIDE the card, between the content and the border */
+    padding: 2.5rem;
+    
+    /* Other visual properties to make the box model visible */
+    background-color: #eff6ff;
+    border-radius: 8px;
+    box-sizing: border-box; /* This ensures padding and border are included in the element's total size */
+    text-align: center;
+}
+
+/* A nested list for the card */
+.card ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 1.5rem;
+}
+
+/* Button styling to show more basic CSS properties */
+.styled-button {
+    background-color: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    /* Padding is used to control the button's size */
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 1.5rem; /* Margin separates the button from the text */
+    transition: background-color 0.3s ease;
+}
+
+.styled-button:hover {
+    background-color: #1e40af;
+}
